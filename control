@@ -1,0 +1,8 @@
+Package: com.chillmod.menu
+Name: ChillMod
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Chill Mod menu
+Maintainer: Chill
+Author: Chill
+Section: Tweaks
