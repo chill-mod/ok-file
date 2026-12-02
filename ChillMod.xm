@@ -17,7 +17,7 @@ static ChillWindow *gWin;
 
 // Kích thước icon: 35
 static const CGFloat kIconSize = 35;
-static const CGFloat kIconHalf = kIconSize / 2;
+static const CGFloat kIconHalf = kIconSize / 1;
 
 // Lấy view controller của app gốc (bỏ qua window của tweak)
 static UIViewController *ChillAppVC(void) {
